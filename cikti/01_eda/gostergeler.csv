@@ -1,0 +1,78 @@
+gösterge,başlık,SDG,açıklama,düzey,kaynak_kolon,cevap_sayısı,eksik_%,İstanbul_%,mahalle_başı_medyan_cevap,ilçe_eta2,durum,neden,uyarı
+ses_d_e,Yoksulluk,SDG 1,SES grubu D veya E,hane,BSES_skor,50350,0.1,32.1,56,0.39,seçildi,,
+arac_yok,Yoksulluk,SDG 1,Hanede otomobil yok,hane,B18amvm_arac,50343,0.1,74.6,56,0.4,seçildi,,
+komur_odun_isinma,Yoksulluk,SDG 1,Kömür/odun sobasıyla ısınıyor,hane,B12i_komur,50390,0.0,6.1,56,0.3,seçildi,,
+kiraci,Yoksulluk,SDG 1,Kiracı,hane,BmulkB7,50390,0.0,40.4,56,0.25,elendi,"Tutarsız ya da gereksiz: Kiracılık ihtiyaç değil konut durumu; en yüksek Fatih, Şişli, Beyoğlu gibi merkez ilçelerde (%50+)",
+oda_basi_2den_fazla_kisi,Yoksulluk,SDG 1,Oda başına 2'den fazla kişi (kalabalık),hane,B9oda + kişi sayısı,50272,0.2,1.8,56,0.24,elendi,"Çok nadir: İstanbul genelinde %2'nin altında, mahallede 1-2 vakaya dayanır",
+ekonomik_durum_dusuk,Yoksulluk,SDG 1,Ekonomik durumunu düşük/orta-düşük görüyor,D1 modülü,D13ekoseviye,12274,,35.0,14,0.31,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+maddi_nedenle_tatil_yok,Yoksulluk,SDG 1,Maddi nedenle tatile gidemiyor,D1 modülü,D19,24206,,25.5,21,0.64,seçildi,,
+kronik_hastali_hane,Sağlık,SDG 3,Hanede kronik hasta var,hane,B1kronik_has,50390,0.0,24.3,56,0.47,seçildi,,
+kronik_hastali_hane_A,Sağlık,SDG 3,Hanede kronik hasta var (kişi listesinden),hane,A1*,50390,0.0,24.3,56,0.47,elendi,Tutarsız ya da gereksiz: B1 kronik hastalık sorusuyla birebir aynı (hanelerin %100'ünde aynı cevap),
+engelli_bireyli_hane,Sağlık,SDG 3,Hanede engelli birey var,hane,B2engelli,50390,0.0,4.4,56,0.27,seçildi,,
+psikolojik_rahatsizlik,Sağlık,SDG 3,Hanede psikolojik rahatsızlığı olan var,hane,B3psiko,50390,0.0,1.4,56,0.12,elendi,"Çok nadir: İstanbul genelinde %2'nin altında, mahallede 1-2 vakaya dayanır",
+ozel_bakim_gerektiren,Sağlık,SDG 3,Down/otizm/Alzheimer/demans,hane,"B4, B5",50390,0.0,0.8,56,0.1,elendi,"Çok nadir: İstanbul genelinde %2'nin altında, mahallede 1-2 vakaya dayanır",
+yasli_bireyli_hane,Sağlık,SDG 3,Hanede 66 yaş üstü birey var,hane,Ayas_araligi,50390,0.0,14.8,56,0.39,seçildi,,
+engelli_erisim_zorlugu,Sağlık,SDG 3,Engelli birey ulaşım/kaldırım/sağlıkta zorlanıyor,engelli haneler,B2a*,2208,,60.4,3,0.1,elendi,Mahalle başına çok az cevap (medyan < 10): mahalle oranı güvenilmez,
+saglik_kotu,Sağlık,SDG 3,Sağlığını kötü buluyor,D1 modülü,D11saglikdurum,12255,,6.7,14,0.12,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+spor_yapmiyor,Sağlık,SDG 3,Hiç spor yapmıyor,D1 modülü,D14aortspor,12324,,87.0,14,0.23,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+stres_cok_fazla,Sağlık,SDG 3,Çok fazla stres yaşıyor,D1 modülü,D12duygu_stres,12277,,14.8,14,0.19,elendi,Tutarsız ya da gereksiz: Anketör etkisi şüphesi: ilçeler arasında %2 ile %35 arası uç fark (Bağcılar %2),
+okuryazar_degil,Eğitim ve dijital erişim,SDG 4,Okuma yazma bilmiyor (18+),kişi,Aegitim_durumu,118619,0.2,3.3,136,0.27,seçildi,,
+en_fazla_ilkokul,Eğitim ve dijital erişim,SDG 4,En fazla ilkokul mezunu (26+),kişi,Aegitim_durumu,96837,0.2,37.5,112,0.47,seçildi,,
+universite_mezunu,Eğitim ve dijital erişim,SDG 4,Üniversite mezunu (26+),kişi,Aegitim_durumu,96837,0.2,19.1,112,0.49,elendi,Tutarsız ya da gereksiz: İhtiyacı değil avantajı ölçüyor; eğitim düzeyini 'en fazla ilkokul' temsil ediyor (r = -0.68),
+neet_18_25,Eğitim ve dijital erişim,SDG 4,Genç (18-25) ne okulda ne işte,kişi,"Acalisma_durumu, Aogrenci_mi",21799,0.2,26.7,23,0.22,seçildi,,
+internet_yok,Eğitim ve dijital erişim,SDG 4,Evde internet yok,hane,B14e_int,50390,0.0,30.9,56,0.32,seçildi,,
+bilgisayar_tablet_yok,Eğitim ve dijital erişim,SDG 4,Evde bilgisayar/tablet yok,hane,B14e_laptop/tablet/m_pc,50390,0.0,50.1,56,0.44,elendi,Gereksiz: 'ogrencili_hanede_cihaz_yok' ile neredeyse aynı (mahalle düzeyinde r = 0.90),
+ogrencili_hanede_cihaz_yok,Eğitim ve dijital erişim,SDG 4,Öğrenci olan hanede bilgisayar/tablet yok,öğrencili haneler,B14e + Aogrenci_mi,22628,,46.7,25,0.34,seçildi,,
+edevlet_yapamiyor,Eğitim ve dijital erişim,SDG 4,e-Devlet işlemini kendi yapamıyor,D2 modülü,D24biryardim_edevlet,12436,,57.3,14,0.29,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+cihaz_hicbiri_isaretli,Eğitim ve dijital erişim,SDG 4,Cihaz listesinde 'hiçbiri' işaretli,hane,B14e_hicbiri,50390,0.0,44.9,56,0.86,elendi,Tutarsız ya da gereksiz: Tutarsız: 'hiçbiri' işaretleyen 11 bin hane internet de işaretlemiş,
+issizlik,İstihdam,SDG 8,"İşsizlik oranı (18-65, işgücü içinde)",kişi,Acalisma_durumu,60418,0.2,17.7,68,0.32,seçildi,,
+genc_issizlik,İstihdam,SDG 8,Genç işsizlik (18-25),kişi,Acalisma_durumu,11113,0.2,31.7,12,0.14,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+kadin_calismiyor,İstihdam,SDG 8,Çalışma yaşındaki kadın çalışmıyor,kişi,"Acalisma_durumu, Acinsiyet",54752,0.1,77.1,63,0.41,seçildi,,
+duzensiz_is,İstihdam,SDG 8,Düzensiz işte / seyyar çalışıyor,kişi,Acalisma_durumu,49713,0.0,12.3,53,0.21,seçildi,,
+calisani_olmayan_hane,İstihdam,SDG 8,Çalışma yaşında kimse çalışmıyor,hane,Acalisma_durumu,47758,,22.3,53,0.3,seçildi,,
+evini_riskli_buluyor,Konut ve deprem güvenliği,SDG 11,Evini depreme karşı riskli buluyor,hane,B11aev_risk,50353,0.1,17.1,56,0.27,seçildi,,
+ev_riskini_bilmiyor,Konut ve deprem güvenliği,SDG 11,Evinin deprem riskini bilmiyor,hane,B11aev_risk,50353,0.1,14.6,56,0.33,seçildi,,
+kentsel_donusum_gerekli,Konut ve deprem güvenliği,SDG 11,Binasının dönüşüme ihtiyacı var diyor,hane,B11kentseld,50358,0.1,21.4,56,0.26,elendi,Gereksiz: 'evini_riskli_buluyor' ile neredeyse aynı (mahalle düzeyinde r = 0.86),
+riskli_ama_odemez,Konut ve deprem güvenliği,SDG 11,Riskli ama dönüşüme ücret ödemez,hane,"B11aev_risk, B11ckducret",50353,0.1,12.7,56,0.31,elendi,Tutarsız ya da gereksiz: Yalnızca evini riskli bulanlara sorulmuş; 'evini riskli buluyor' ile neredeyse aynı,
+bina_30_yas_ustu,Konut ve deprem güvenliği,SDG 11,Bina 30 yaş üstü,hane,B8bina_yas,25268,49.9,37.1,30,0.59,elendi,Çok eksik: soruyu alması gerekenlerin %30'ından fazlası boş ya da '0',
+kisi_basi_20m2_alti,Konut ve deprem güvenliği,SDG 11,Kişi başı 20 m² altı,hane,B10netm2,37585,25.4,15.8,44,0.38,seçildi,,
+gecekondu,Konut ve deprem güvenliği,SDG 11,Gecekonduda yaşıyor,hane,Bkonut_tur,50256,0.3,0.9,56,0.12,elendi,"Çok nadir: İstanbul genelinde %2'nin altında, mahallede 1-2 vakaya dayanır",
+mustakil_ev,Konut ve deprem güvenliği,SDG 11,Müstakil evde yaşıyor,hane,Bkonut_tur,50256,0.3,31.2,56,0.81,elendi,"Tutarsız ya da gereksiz: Saha kodlaması: Bağcılar, Bahçelievler, Avcılar'da hanelerin neredeyse tamamı 'müstakil'",
+bina_olanagi_yok,Konut ve deprem güvenliği,SDG 11,Binada asansör/kapıcı/otopark/balkon yok,hane,B13b_hicbiri,50390,0.0,49.6,56,0.76,elendi,Tutarsız ya da gereksiz: Müstakil kodlamasıyla aynı saha sorunu (ilçe farkı aşırı yüksek),
+memnun_degil_hava,Kent hizmetleri,SDG 11,Memnun değil: hava kalitesi,hane,C3mahmem_hava,49460,1.8,23.4,55,0.31,seçildi,,
+memnun_degil_su,Kent hizmetleri,SDG 11,Memnun değil: su,hane,C3mahmem_su,49461,1.8,32.1,55,0.3,seçildi,,
+memnun_degil_ses,Kent hizmetleri,SDG 11,Memnun değil: gürültü,hane,C3mahmem_ses,49459,1.8,25.6,55,0.26,seçildi,,
+memnun_degil_temiz,Kent hizmetleri,SDG 11,Memnun değil: temizlik,hane,C3mahmem_temiz,49456,1.9,21.1,55,0.2,seçildi,,
+memnun_degil_aydin,Kent hizmetleri,SDG 11,Memnun değil: aydınlatma,hane,C3mahmem_aydin,49452,1.9,16.2,55,0.16,seçildi,,
+memnun_degil_kanaliz,Kent hizmetleri,SDG 11,Memnun değil: kanalizasyon,hane,C3mahmem_kanaliz,49461,1.8,15.9,55,0.15,seçildi,,
+memnun_degil_elektrik,Kent hizmetleri,SDG 11,Memnun değil: elektrik,hane,C3mahmem_elektrik,49461,1.8,14.0,55,0.18,seçildi,,
+memnun_degil_ttasima,Kent hizmetleri,SDG 11,Memnun değil: toplu taşıma,hane,C3mahmem_ttasima,49460,1.8,22.2,55,0.22,seçildi,,
+memnun_degil_kaldirim,Kent hizmetleri,SDG 11,Memnun değil: kaldırım,hane,C3mahmem_kaldirim,49461,1.8,24.6,55,0.26,seçildi,,
+memnun_degil_yesila,Kent hizmetleri,SDG 11,Memnun değil: yeşil alan,hane,C3mahmem_yesila,49461,1.8,30.4,55,0.31,seçildi,,
+memnun_degil_internet,Kent hizmetleri,SDG 11,Memnun değil: internet altyapısı,hane,C3mahmem_internet,49453,1.9,22.2,55,0.17,seçildi,,
+musluk_suyu_icmiyor,Kent hizmetleri,SDG 11,Musluk suyunu içmiyor,D4 modülü,D43amusluk,12560,,86.3,14,0.33,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+internet_hizi_memnun_degil,Kent hizmetleri,SDG 11,İnternet hızından memnun değil,D2 modülü,D2intmem_hiz,7610,,32.4,9,0.21,elendi,Mahalle başına çok az cevap (medyan < 10): mahalle oranı güvenilmez,
+atik_ayristirmiyor,Atık ve geri dönüşüm,SDG 12,Atıkları hiç ayrıştırmıyor,hane,B16agerid,50390,0.0,65.9,56,0.5,seçildi,,
+yakinda_geri_donusum_unitesi_yok,Atık ve geri dönüşüm,SDG 12,Yakında geri dönüşüm ünitesi yok,hane,B16cngeridy_unite,50390,0.0,24.2,56,0.26,seçildi,,
+nasil_ayristirilir_bilmiyor,Atık ve geri dönüşüm,SDG 12,Nasıl ayrıştıracağını bilmiyor,hane,B16cangeridy_nasbilmeme,50390,0.0,36.8,56,0.34,seçildi,,
+sosyal_yardim_aliyor,Sosyal yardım,SDG 1,Sosyal yardım alıyor,hane,B19asosyard,50388,0.0,13.0,56,0.57,seçildi,,
+yardim_ihtiyaci_beyan,Sosyal yardım,SDG 1,Yardıma ihtiyacı olduğunu söylüyor,31 ilçe,B19bsosyar_iyok,39782,,37.6,56,0.41,elendi,Gereksiz: 'ihtiyaci_var_ama_almiyor' ile neredeyse aynı (mahalle düzeyinde r = 0.90),
+ihtiyaci_var_ama_almiyor,Sosyal yardım,SDG 1,İhtiyacı var ama yardım almıyor,31 ilçe,"B19a, B19b",39781,,31.1,56,0.39,seçildi,,
+gida_yardimi_ihtiyaci,Sosyal yardım,SDG 1,Gıda yardımına ihtiyaç var,31 ilçe,B19bsosyar_iyok,39782,,11.8,56,0.37,seçildi,,
+kira_fatura_yardimi_ihtiyaci,Sosyal yardım,SDG 1,Kira/fatura yardımına ihtiyaç var,31 ilçe,B19bsosyar_iyok,39782,,15.7,56,0.37,seçildi,,
+gece_mahallede_guvensiz,Asayiş ve güvenlik,SDG 16,Gece mahallesinde kendini güvende hissetmiyor,D3 modülü,D31guven_ycgece,12050,,28.5,14,0.17,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+gunduz_mahallede_guvensiz,Asayiş ve güvenlik,SDG 16,Gündüz mahallesinde güvende hissetmiyor,D3 modülü,D31guven_ycevgunduz,12050,,17.2,14,0.12,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+evde_guvensiz,Asayiş ve güvenlik,SDG 16,Evinde güvende hissetmiyor,D3 modülü,D31guven_evb,12048,,12.5,14,0.17,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+istanbulda_gece_guvensiz,Asayiş ve güvenlik,SDG 16,İstanbul'da gece güvende hissetmiyor,D3 modülü,D31guven_istgece,12049,,32.0,14,0.33,elendi,Tutarsız ya da gereksiz: Mahalleye değil şehre ait bir algı,
+sik_hirsiz,Asayiş ve güvenlik,SDG 16,Mahallede sık: hırsızlık,D3 modülü,D32olay_hirsiz,12043,,10.9,14,0.18,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_gasp,Asayiş ve güvenlik,SDG 16,Mahallede sık: gasp,D3 modülü,D32olay_gasp,12044,,7.2,14,0.24,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_arach,Asayiş ve güvenlik,SDG 16,Mahallede sık: araç hırsızlığı,D3 modülü,D32olay_arach,12043,,9.8,14,0.19,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_sokalkol,Asayiş ve güvenlik,SDG 16,Mahallede sık: sokakta alkol,D3 modülü,D32olay_sokalkol,12042,,16.0,14,0.2,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_sokuyus,Asayiş ve güvenlik,SDG 16,Mahallede sık: sokakta madde kullanımı,D3 modülü,D32olay_sokuyus,12042,,14.3,14,0.27,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_sokkavga,Asayiş ve güvenlik,SDG 16,Mahallede sık: sokak kavgası,D3 modülü,D32olay_sokkavga,12044,,11.2,14,0.3,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_staciz,Asayiş ve güvenlik,SDG 16,Mahallede sık: sokak tacizi,D3 modülü,D32olay_staciz,12044,,7.6,14,0.18,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_ftaciz,Asayiş ve güvenlik,SDG 16,Mahallede sık: fiziksel taciz,D3 modülü,D32olay_ftaciz,12044,,6.5,14,0.21,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_kumar,Asayiş ve güvenlik,SDG 16,Mahallede sık: kumar,D3 modülü,D32olay_kumar,12041,,6.4,14,0.15,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+sik_arkaza,Asayiş ve güvenlik,SDG 16,Mahallede sık: 'arkaza' (açıklaması yok),D3 modülü,D32olay_arkaza,12044,,7.2,14,0.2,elendi,Tutarsız ya da gereksiz: Sorunun ne olduğu ankette açıklanmamış,
+sik_mafya,Asayiş ve güvenlik,SDG 16,Mahallede sık: çete/mafya,D3 modülü,D32olay_mafya,12044,,4.9,14,0.18,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı
+mahalleye_ait_hissetmiyor,Asayiş ve güvenlik,SDG 16,Mahallesine ait hissetmiyor,D3 modülü,D35ait_mahalle,12040,,10.3,14,0.14,seçildi,,Alt örneklem (mahalle başına ~10-20 cevap): mahalle sonucu dikkatle yorumlanmalı

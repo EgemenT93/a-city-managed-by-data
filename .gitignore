@@ -1,0 +1,18 @@
+# fast-loading copies written by the scripts
+data/_onbellek/
+*.parquet
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# dashboard data files written by the scripts (already embedded in panel/*.html)
+panel/*.js
+
+# OS / Office temp files
+.DS_Store
+Thumbs.db
+~$*
+*.tmp
