@@ -27,7 +27,7 @@ Istanbul Metropolitan Municipality (İBB) Data-Driven Management household surve
 | `kaynak/` | District populations (TÜİK ADNKS 2021) |
 | `cikti/` | Outputs of the three scripts |
 | `panel/` | Dashboard in English and Turkish, one HTML file each |
-| `belgeler/` | EDA and clustering reports (EN/TR), presentation |
+| `belgeler/` | EDA, clustering and social-aid reports (EN/TR), presentation |
 
 Code comments, output files and column names are in Turkish.
 
