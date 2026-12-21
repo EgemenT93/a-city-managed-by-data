@@ -96,13 +96,21 @@ Indicators within a theme correlate more (mean |r| 0.36) than across themes (0.1
 - **Apply it to unmet demand:** 12,380 surveyed households say they need aid but do not receive it. Each gets a score: its similarity to current recipients.
 - **Group:** K-Means (k = 4) on the score gives four priority groups (silhouette 0.62).
 
-| Model (5-fold cross-validation) | ROC-AUC | PR-AUC |
-|---|---|---|
-| Random Forest | 0.806 | 0.291 |
-| LightGBM with monotonic constraints (used) | 0.799 | 0.279 |
-| MLP | 0.778 | 0.243 |
+### Models tried and choice
 
-LightGBM is used for the groups: its score is close to Random Forest, need indicators such as unemployment or chronic illness cannot lower the predicted probability, and its trees run directly in the dashboard form.
+To learn the policy we compared three models on the same 31 features with 5-fold cross-validation (out-of-fold predictions, so each household is scored by a model that did not see it). The metric is ROC-AUC: how well the model ranks recipients above non-recipients.
+
+| Model | ROC-AUC (5-fold) |
+|---|---|
+| Random Forest | 0.806 |
+| LightGBM (used) | 0.799 |
+| MLP (neural network) | 0.778 |
+
+A randomised hyperparameter search (LightGBM 40, MLP 40, Random Forest 20 settings) improved ROC-AUC by at most 0.01 and did not change the ranking, so the default settings were kept.
+
+**Why LightGBM:** it is almost as good as Random Forest, the tree models clearly beat the MLP, and the trained LightGBM trees run directly in the dashboard's household form, so the panel uses exactly the same model as the analysis (difference below 0.000001 on 200 test households).
+
+![ROC curves](belgeler/roc_en.png)
 
 | Priority group | Surveyed households | Estimated households in the 31 districts |
 |---|---|---|
